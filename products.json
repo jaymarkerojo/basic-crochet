@@ -1,0 +1,132 @@
+[
+  {
+    "id": "ss-tulip",
+    "name": "Tulip",
+    "category": "Single Stems",
+    "price": 100,
+    "description": "A soft, classic tulip handcrafted in your choice of colour.",
+    "image": "3.png",
+    "emoji": "🌷",
+    "color": "#F2A7BB"
+  },
+  {
+    "id": "ss-daisy",
+    "name": "Daisy",
+    "category": "Single Stems",
+    "price": 100,
+    "description": "Cheerful daisy with a sunny centre — brightens any space.",
+    "image": "2.png",
+    "emoji": "🌼",
+    "color": "#FAD7E2"
+  },
+  {
+    "id": "ss-sunflower",
+    "name": "Sunflower",
+    "category": "Single Stems",
+    "price": 100,
+    "description": "Bold and warm — a crocheted sunflower full of energy.",
+    "image": "1.png",
+    "emoji": "🌻",
+    "color": "#F5C542"
+  },
+  {
+    "id": "ss-rose",
+    "name": "Rose",
+    "category": "Single Stems",
+    "price": 120,
+    "description": "A timeless crocheted rose, perfect for gifting.",
+    "image": "8.png",
+    "emoji": "🌹",
+    "color": "#E07899"
+  },
+  {
+    "id": "ss-carnation",
+    "name": "Carnation",
+    "category": "Single Stems",
+    "price": 120,
+    "description": "Ruffled and romantic — hand-stitched carnation in bloom.",
+    "image": "4.png",
+    "emoji": "🌸",
+    "color": "#F2A7BB"
+  },
+  {
+    "id": "bq-3tulips",
+    "name": "3 Tulips",
+    "category": "Bouquets",
+    "price": 300,
+    "description": "A trio of soft tulips wrapped together beautifully.",
+    "image": "7.png",
+    "emoji": "💐",
+    "color": "#F2A7BB"
+  },
+  {
+    "id": "bq-3sunflowers",
+    "name": "3 Sunflowers",
+    "category": "Bouquets",
+    "price": 300,
+    "description": "Three crocheted sunflowers — a warm, golden bundle.",
+    "image": "9.png",
+    "emoji": "🌻",
+    "color": "#F5C542"
+  },
+  {
+    "id": "bq-lavender",
+    "name": "Flower with Lavender",
+    "category": "Bouquets",
+    "price": 200,
+    "description": "A flower paired with delicate lavender sprigs.",
+    "image": "6.png",
+    "emoji": "💜",
+    "color": "#C4A8D4"
+  },
+  {
+    "id": "bq-forgetmenot",
+    "name": "Flower with Forget-me-not",
+    "category": "Bouquets",
+    "price": 200,
+    "description": "A bloom paired with sweet forget-me-nots.",
+    "image": "5.png",
+    "emoji": "🩵",
+    "color": "#A8C5D4"
+  },
+  {
+    "id": "kc-octopus",
+    "name": "Octopus",
+    "category": "Keychains",
+    "price": 40,
+    "description": "An adorable mini octopus keychain — super squishy.",
+    "image": "10.png",
+    "emoji": "🐙",
+    "color": "#B8A8D4"
+  },
+  {
+    "id": "kc-jellyfish",
+    "name": "Jellyfish",
+    "category": "Keychains",
+    "price": 60,
+    "description": "Wiggly tentacles and a round body — too cute to miss.",
+    "image": "11.png",
+    "emoji": "🪼",
+    "color": "#A8D4E8"
+  },
+  {
+    "id": "kc-cactus",
+    "name": "Mini Cactus",
+    "category": "Keychains",
+    "price": 120,
+    "description": "A tiny crochet cactus with a plump, huggable shape.",
+    "image": "12.png",
+    "emoji": "🌵",
+    "color": "#A8C5A0"
+  },
+  {
+    "id": "kc-broccoli",
+    "name": "Broccoli",
+    "category": "Keychains",
+    "price": 60,
+    "description": "Everyone's fave veggie — now in keychain form!",
+    "image": "13.png",
+    "emoji": "🥦",
+    "color": "#A8C5A0"
+  }
+]
